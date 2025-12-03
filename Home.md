@@ -10,7 +10,7 @@ Create: Food is an add-on for [Farmer's Delight](https://www.curseforge.com/mine
 
 ### **Current Content:**
 
-* Hundreds of new food-related items, including dozens of new fluids. View the item list [here](https://github.com/AverageAnime/create-food/wiki/Item-List).
+* Hundreds of new food-related items, including dozens of new fluids. View the item list [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Item-list).
 * Various additions to enhance mod compatibility. Read more [here](https://github.com/AverageAnime/create-food/wiki/Compatibility).
 * Version and mod loader differences are listed [here](https://github.com/AverageAnime/create-food/wiki/Version-Differences).
 
