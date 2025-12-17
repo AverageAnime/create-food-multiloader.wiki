@@ -1,7 +1,6 @@
 ### ***2.0.0***
 
-### **Optional items available for:**
-
+Mod compatibility items available for:
 * Cultural Delights
 * End's Delight
 * Expanded Delight
@@ -11,8 +10,6 @@
 * My Nether's Delight
 * Ube's Delight
 
-### **Full Compatibility List**
-  
 | Mod | New Items | Recipes | Tags|
 |-|-|-|-|
 |Ad Astra Delight|✘|✘|✘|
