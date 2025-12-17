@@ -10,14 +10,16 @@ disable_items = ["strider_meatball"]
 ## Tooltips
 
 ### Tooltip Behavior
-- **require_shift**: Set to `true` to require holding Shift to view ingredient tooltips (default: `false`)
+- **show_compat**: View mod compatibility info in tooltips (default: `true`)
+- **show_ingredients**: View ingredients in tooltips (default: `true`)
+- **require_shift**: Require holding Shift to view tooltips (default: `false`)
 
 ### Adding Custom Tooltips
-Format: `item_key,ingredients`
+Format: `item_key|ingredients`
 
 * Add ingredient or mod compatibility info tooltips to any item using the `custom_tooltips` list.
 
 ```
-"farmersdelight:hamburger,onion,lettuce,tomato"
+"farmersdelight:hamburger|onion,lettuce,tomato"
 ```
 > **Note: Changes to custom tooltips require a game restart.**
