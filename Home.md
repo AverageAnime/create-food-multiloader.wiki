@@ -2,8 +2,7 @@
 ### **About:**
 
 Create: Food is an add-on for [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight) based on expanding food content found in Create, Farmer's Delight, and vanilla MC.
-
-Highly compatible with other Create and Farmer's Delight addons. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Compatibility).
+Compatible with other Create and Farmer's Delight addons. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Compatibility).
 
 ### **Required Dependencies:**
 
