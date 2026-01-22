@@ -7,6 +7,8 @@ _Note: Display blocks are not currently obtainable via recipes._
 * While empty-handed, use `Shift + RMB` on empty plates to toggle plate size.
 * Add servings by using `RMB` with a compatible food item.
 * Remove servings with `RMB` to remove one item or `Shift + RMB` to remove all.
+* Some items can be served on both plate sizes.
+  * Currently only applies to baked potatoes.
 * When broken with `LMB`:
   * Full plate drops the block version. If partially filled, you receive the individual food items and a bowl.
 
