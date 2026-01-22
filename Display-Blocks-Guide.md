@@ -1,3 +1,5 @@
+_Note: Display blocks are not currently obtainable via recipes._
+
 **Plates:**
 
 * While holding a Minecraft bowl, use `Shift + RMB` to place.
