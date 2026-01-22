@@ -2,7 +2,7 @@
 Format: `item_id`
 
 * Create: Food items can be hidden in game by adding entries to the `disable_items` list. Recipes are also disabled.
-
+* In 2.1.0+ display blocks are also hidden.
 ```
 disable_items = ["strider_meatball"]
 ```
