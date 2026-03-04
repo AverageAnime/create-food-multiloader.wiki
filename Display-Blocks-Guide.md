@@ -22,4 +22,4 @@ _Note: Display blocks are not currently obtainable via recipes._
 
 * Display Delight plates can be placed as Create: Food plates using `Shift + RMB`.
 * Food items from Create: Food can be placed on Display Delight plates.
-* Includes recipe to convert plates into bowls.
+* Includes recipes to convert plates/bowls.
