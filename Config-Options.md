@@ -38,9 +38,9 @@ Format: `input_item|remainder_item`
 ## Hand Crafting
 - **enable_hand_crafting**: Toggle crafting two-ingredient recipes via `RMB` (default: `true`)
 ### Mod Filter
-Format: `mod_id`
-* Restrict hand crafting to only produce items from specific mods using the `hand_craft_filter` list. If empty, all recipes are allowed.
+Format: `mod:mod_id`,  `item:mod_id:item_id`,  `tag:mod_id:tag_name`
+* Restrict hand crafting to only allow outputs matching the `hand_craft_filter` list. If empty, all recipes are allowed.
 ```
-hand_craft_filter = ["createfood", "farmersdelight"]
+hand_craft_filter = ["mod:createfood", "item:farmersdelight:hamburger", "tag:c:foods"]
 ```
 ---
