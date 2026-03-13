@@ -3,7 +3,7 @@ _Note: These interactions are also available through recipes and crafting remain
 * Hold a filled cloth filter in your main hand and `RMB` to use it.
   * Some filters require a container item in your offhand to produce a result.
 
-**Examples:**
+**Defaults:**
 * **Egg** (`cloth_filter_egg`):
   * `RMB` with a glass bottle in offhand → produces `egg_whites_bottle`; filter becomes `cloth_filter_egg_yolk`.
 * **Egg Yolk** (`cloth_filter_egg_yolk`):
