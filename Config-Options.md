@@ -42,7 +42,7 @@ Format: `filter_item|offhand_item|filter_result|container_result`
 "createfood:cloth_filter_egg_yolk|none|createfood:cloth_filter|createfood:egg_yolk"
 ```
 
-## Hand Crafting
+## Handcrafting
 - **enable_hand_crafting**: Toggle crafting two-ingredient recipes via `RMB` (default: `true`)
 ### Filtering
 Format: `mod:mod_id`,  `item:mod_id:item_id`,  `tag:mod_id:tag_name`
