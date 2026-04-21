@@ -6,7 +6,7 @@ Create: Food has no required dependencies. However, for full use as intended, th
 * [Create](https://www.curseforge.com/minecraft/mc-mods/create)
 * [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
 
-These mods are non-essential, but still recommended. Without them, there are noticeable content gaps.
+These mods are non-essential, but still recommended. Without them, there are noticeable gaps.
 * [Delightful Creators](https://www.curseforge.com/minecraft/mc-mods/delightful-creators-forge)
 * [Display Delight](https://www.curseforge.com/minecraft/mc-mods/display-delight)
 
