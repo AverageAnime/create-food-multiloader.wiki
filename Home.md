@@ -16,7 +16,7 @@ These mods are non-essential, but still recommended. Without them, there are not
 * Compatible with various Create and Farmer's Delight addons. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Compatibility).
 * Handcrafting system for simple recipes. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Handcrafting-Guide).
 * Most food can be displayed on plates. Add custom display plates through the config. Read the guide [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Display-Blocks-Guide).
-* Cloth filers usable by hand or in recipes. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Cloth-Filters-Guide).
+* Cloth filters usable by hand or in recipes. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Cloth-Filters-Guide).
 * Two storage blocks. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Storage-Blocks-Guide).
 * Everything is highly configurable, including modifying nutrition & saturation. Read more about the config [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Config-Options).
 * Fully implemented effects from [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight), the [Let's Do series](https://lets-do.ch/), and [Kaleidoscope Cookery](https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-cookery).
