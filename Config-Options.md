@@ -14,7 +14,7 @@ disable_items = ["strider_meatball"]
 
 ## Custom Display Block
 Format: `mod:item_id|display_type|max_stack`
-> **Note: Custom display blocks will require new models/blockstate/loot_table files.**
+> **Note: Custom display blocks will require new model/blockstate/loot_table files.**
 * Register items from other mods to be placeable as display blocks using the `custom_display_block` list.
 * `display_type` must be one of: `plate`, `small_plate`, `bottle`, `bowl`, `salad_bowl`
 * `max_stack` controls the maximum number of items that can be placed on the display block.
