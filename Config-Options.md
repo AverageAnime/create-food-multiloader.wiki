@@ -165,7 +165,7 @@ show_sack_block_icons = true
 Format: `name|slopeFindDistance|levelDecreasePerBlock`
 > **Note: Custom fluids will require new texture files.**
 * Register brand-new fluids under the `createfood:` namespace using the `fluid` list.
-* `name` becomes the fluid's registry ID: `createfood:<name>`. A bucket items are registered automatically.
+* `name` becomes the fluid's registry ID: `createfood:<name>`. Bucket items are registered automatically.
 * Control how the fluid flows with `slopeFindDistance` and `levelDecreasePerBlock`.
 > **Note: Changes require a game restart.**
 ```toml
