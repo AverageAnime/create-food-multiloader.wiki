@@ -1,3 +1,14 @@
+### ***2.5.0***
+
+#### New:
+![newprev240](https://github.com/user-attachments/assets/c0ef7c6c-5f4a-40ae-840d-091340765f42)
+
+#### Items:
+![fullprev240](https://github.com/user-attachments/assets/acb5a07e-b59a-4222-b240-756566434f2a)
+
+#### Fluids:
+![bucketprev240](https://github.com/user-attachments/assets/993237fc-c7c8-4325-a47b-9e9401f5b213)
+
 ### ***2.4.0***
 
 #### New:
