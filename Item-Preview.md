@@ -1,13 +1,13 @@
 ### ***2.7.0***
 
 #### New:
-<img width="664" height="90" alt="newprev270" src="https://github.com/user-attachments/assets/a9de6be1-75ac-4d64-99c4-ac9fce31a0ea" />
+![newprev270](https://github.com/user-attachments/assets/a9de6be1-75ac-4d64-99c4-ac9fce31a0ea)
 
 #### Items:
-<img width="664" height="1880" alt="fullprev270" src="https://github.com/user-attachments/assets/cf037ec1-2b8b-498b-91fd-74de1526c7ea" />
+![fullprev270](https://github.com/user-attachments/assets/cf037ec1-2b8b-498b-91fd-74de1526c7ea)
 
 #### Fluids:
-<img width="664" height="218" alt="bucketprev270" src="https://github.com/user-attachments/assets/05f967e7-ed4d-4aa4-8a68-ce33d55f80ac" />
+![bucketprev270](https://github.com/user-attachments/assets/05f967e7-ed4d-4aa4-8a68-ce33d55f80ac)
 
 ### ***2.5.0***
 
