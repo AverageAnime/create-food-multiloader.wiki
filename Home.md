@@ -1,9 +1,8 @@
 ![cflogobanner](https://github.com/user-attachments/assets/459fad44-da37-49a6-99e9-83085f49c48d)
 ### **About:**
-Create: Food is an add-on based on expanding food content found in Create & Farmer's Delight.
+Create: Food is an add-on based on expanding food content found in Minecraft.
 
-### **Recommended Mods:**
-These are not required dependencies, however, for full intended use, these mods are essential. Without them, many items are impossible to craft.
+These mods are not required, but are essential. Without them, many items are impossible to craft.
 * [Create](https://www.curseforge.com/minecraft/mc-mods/create)
 * [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight)
 
@@ -11,24 +10,27 @@ These mods are non-essential, but recommended. Without them, there are noticeabl
 * [Delightful Creators](https://www.curseforge.com/minecraft/mc-mods/delightful-creators-forge)
 * [Display Delight](https://www.curseforge.com/minecraft/mc-mods/display-delight)
 
+Information regarding compatibility with Create & Farmer's Delight addons can be found [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Compatibility).
+
 ### **Current Content:**
 
 * Over 1000 food-related items and over 100 new fluids. View the item list [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Item-list).
-* Compatible with various Create and Farmer's Delight addons. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Compatibility).
 * Everything is highly configurable, including hiding items, modifying nutrition/saturation values, and adding your own custom items, blocks, fluids, and display plates. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Config-Options).
-* Fully implemented effects from [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight), the [Let's Do series](https://lets-do.ch/), and [Kaleidoscope Cookery](https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-cookery).
+* Fully implemented effects from [Farmer's Delight](https://www.curseforge.com/minecraft/mc-mods/farmers-delight), the [Let's Do series](https://lets-do.ch/), [Kaleidoscope Cookery](https://www.curseforge.com/minecraft/mc-mods/kaleidoscope-cookery), and more.
 * Handcrafting system for simple recipes. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Handcrafting-Guide).
-* Most food can be displayed on plates. Read the guide [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Display-Blocks-Guide).
+* Anything can be displayed on plates/bowls. You can also eat directly from the plates or use them as cutting boards. Read the guide [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Display-Blocks-Guide).
 * Cloth filters usable by hand or in recipes. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Cloth-Filters-Guide).
+* Cook ingredients by holding them near a campfire or other heat source. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Campfire-Cooking-Guide).
+* Small display bowls hold fluid, letting you dip food. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Fluid-Dipping-Guide).
 * Two storage blocks, the cloth sack and the ration box. Read more [here](https://github.com/AverageAnime/create-food-multiloader/wiki/Storage-Blocks-Guide).
-* Placeable pizzas, cakes, pies (including pumpkin pie), and more.
+* Placeable blocks for pizzas, cakes, pies, and more.
 * Animated textures for hot drinks.
 
 Information on versions prior to 2.0.0 can be found [here](https://github.com/AverageAnime/create-food/wiki).
 
-### **Item Preview (2.4.0)**
-![fullprev240](https://github.com/user-attachments/assets/508fc303-50e1-433f-9283-5f28ddc60f75)
-![bucketprev240](https://github.com/user-attachments/assets/993237fc-c7c8-4325-a47b-9e9401f5b213)
+### **Item Preview (2.7.0)**
+![fullprev270](https://github.com/user-attachments/assets/cf037ec1-2b8b-498b-91fd-74de1526c7ea)
+![bucketprev270](https://github.com/user-attachments/assets/05f967e7-ed4d-4aa4-8a68-ce33d55f80ac)
 
 ### **My Other Mods**
 * [Create: Engineers](https://www.curseforge.com/minecraft/mc-mods/create-engineers)
