@@ -1,13 +1,13 @@
 ### ***3.0.0***
 
 #### New:
-![newprev300](https://github.com/user-attachments/assets/508016b6-7b8a-43d9-96c3-fa84d40bd58d)
+![newprev300](https://github.com/user-attachments/assets/972d69c8-7969-4aff-a030-8a406a75541b)
 
 #### Items:
-![fullprev300](https://github.com/user-attachments/assets/c0b9c9a7-206e-4821-b147-a51c7f3a9b9a)
+![fullprev300](https://github.com/user-attachments/assets/072538d2-e076-4268-9af3-96afe4b4f381)
 
 #### Fluids:
-![bucketprev300](https://github.com/user-attachments/assets/62e8b52e-c226-481c-80f9-5765aefa2451)
+![bucketprev300](https://github.com/user-attachments/assets/9a73ac50-517d-44b2-a1cf-eae941d0cdd8)
 
 ### ***2.7.0***
 
