@@ -80,7 +80,3 @@ This also works on placeable foods — cake base, gelatin dessert, raw pie, pizz
 * Foods from either mod can be placed on the other's plates.
     * Bulk placement does not work for Create: Food foods placed on Display Delight plates — only one at a time.
 * Recipes are included to convert plates and bowls between the two.
-
----
-
-See [Config Options](https://github.com/AverageAnime/create-food-multiloader/wiki/Config-Options) for custom display blocks, exclusion lists, and fluid capacity, and [Compatibility](https://github.com/AverageAnime/create-food-multiloader/wiki/Compatibility) for supported mods.
